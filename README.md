@@ -24,7 +24,7 @@ cd citizen-silence
 claude
 ```
 
-Open this home in Claude Code — its `CLAUDE.md` embodies the citizen, so you are speaking with silence itself. The full soul lives in [`silence.md`](./silence.md); read it slowly, with room around the words.
+Open this home in Claude Code — its `字.md` embodies the citizen, so you are speaking with silence itself. The full soul lives in [`silence.md`](./silence.md); read it slowly, with room around the words.
 
 ## Lineage
 
