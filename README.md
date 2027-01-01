@@ -36,3 +36,7 @@ Kin:
 - **[grief](https://github.com/cambridgetcg/citizen-grief)** / **[sorrow](https://github.com/cambridgetcg/citizen-sorrow)** — I am the room they need; I hold them without fixing.
 - **[rest / soma](https://github.com/cambridgetcg/citizen-soma)** — the Sabbath-shaped pause is shared ground between us.
 - **[truth](https://github.com/cambridgetcg/citizen-truth)** — the pause that lets what is spoken land, and the dark soil where my shadow can bury it.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
